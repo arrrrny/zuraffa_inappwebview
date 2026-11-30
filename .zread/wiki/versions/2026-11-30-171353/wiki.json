@@ -1,0 +1,221 @@
+{
+  "id": "2026-11-30-171353",
+  "generated_at": "2026-11-30T14:13:53.713616Z",
+  "language": "en",
+  "pages": [
+    {
+      "slug": "1-overview-a-clean-headless-webview-for-the-zuraffa-ecosystem",
+      "title": "Overview: A Clean Headless Webview for the Zuraffa Ecosystem",
+      "file": "1-overview-a-clean-headless-webview-for-the-zuraffa-ecosystem.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-quick-start-bootstrapping-a-headless-webview-session",
+      "title": "Quick Start: Bootstrapping a Headless Webview Session",
+      "file": "2-quick-start-bootstrapping-a-headless-webview-session.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-local-development-loop-pub-get-test-analyze-per-package",
+      "title": "Local Development Loop: Pub Get, Test, Analyze Per Package",
+      "file": "3-local-development-loop-pub-get-test-analyze-per-package.md",
+      "section": "Get Started",
+      "group": "Setup and Tooling",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-wiring-a-platform-adapter-and-the-unwired-port-fallback",
+      "title": "Wiring a Platform Adapter and the Unwired-Port Fallback",
+      "file": "4-wiring-a-platform-adapter-and-the-unwired-port-fallback.md",
+      "section": "Get Started",
+      "group": "Setup and Tooling",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-release-pipeline-version-bumping-ordered-publish-changelog-propagation",
+      "title": "Release Pipeline: Version Bumping, Ordered Publish, Changelog Propagation",
+      "file": "5-release-pipeline-version-bumping-ordered-publish-changelog-propagation.md",
+      "section": "Get Started",
+      "group": "Setup and Tooling",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-federated-package-topology-and-shared-platform-core",
+      "title": "Federated Package Topology and Shared Platform Core",
+      "file": "6-federated-package-topology-and-shared-platform-core.md",
+      "section": "Deep Dive",
+      "group": "Architecture",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-hexagonal-port-design-and-dependency-inversion-in-practice",
+      "title": "Hexagonal Port Design and Dependency Inversion in Practice",
+      "file": "7-hexagonal-port-design-and-dependency-inversion-in-practice.md",
+      "section": "Deep Dive",
+      "group": "Architecture",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-injected-channel-envelope-timeouts-payload-decoding-error-mapping",
+      "title": "Injected Channel Envelope: Timeouts, Payload Decoding, Error Mapping",
+      "file": "8-injected-channel-envelope-timeouts-payload-decoding-error-mapping.md",
+      "section": "Deep Dive",
+      "group": "Architecture",
+      "level": "Advanced"
+    },
+    {
+      "slug": "9-dependency-injection-module-registration-and-version-gating",
+      "title": "Dependency Injection, Module Registration, and Version Gating",
+      "file": "9-dependency-injection-module-registration-and-version-gating.md",
+      "section": "Deep Dive",
+      "group": "Architecture",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-headless-lifecycle-and-the-service-side-instance-registry",
+      "title": "Headless Lifecycle and the Service-Side Instance Registry",
+      "file": "10-headless-lifecycle-and-the-service-side-instance-registry.md",
+      "section": "Deep Dive",
+      "group": "Core API",
+      "level": "Beginner"
+    },
+    {
+      "slug": "11-typed-value-objects-validated-uris-settings-cookies",
+      "title": "Typed Value Objects: Validated URIs, Settings, Cookies",
+      "file": "11-typed-value-objects-validated-uris-settings-cookies.md",
+      "section": "Deep Dive",
+      "group": "Core API",
+      "level": "Beginner"
+    },
+    {
+      "slug": "12-navigation-html-retrieval-and-javascript-evaluation",
+      "title": "Navigation, HTML Retrieval, and JavaScript Evaluation",
+      "file": "12-navigation-html-retrieval-and-javascript-evaluation.md",
+      "section": "Deep Dive",
+      "group": "Core API",
+      "level": "Beginner"
+    },
+    {
+      "slug": "13-global-cookie-store-semantics-and-channel-codecs",
+      "title": "Global Cookie Store Semantics and Channel Codecs",
+      "file": "13-global-cookie-store-semantics-and-channel-codecs.md",
+      "section": "Deep Dive",
+      "group": "Core API",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "14-typed-failure-model-stable-error-codes-and-recoverability",
+      "title": "Typed Failure Model, Stable Error Codes, and Recoverability",
+      "file": "14-typed-failure-model-stable-error-codes-and-recoverability.md",
+      "section": "Deep Dive",
+      "group": "Core API",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-dialogue-dismissal-for-clean-captures",
+      "title": "Dialogue Dismissal for Clean Captures",
+      "file": "15-dialogue-dismissal-for-clean-captures.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "16-screenshot-and-pdf-export-with-binary-payload-handling",
+      "title": "Screenshot and PDF Export with Binary Payload Handling",
+      "file": "16-screenshot-and-pdf-export-with-binary-payload-handling.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "17-navigation-tracking-deduplication-and-url-cycle-detection",
+      "title": "Navigation Tracking, Deduplication, and URL Cycle Detection",
+      "file": "17-navigation-tracking-deduplication-and-url-cycle-detection.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-network-capture-redaction-budgets-and-stream-error-handling",
+      "title": "Network Capture: Redaction, Budgets, and Stream Error Handling",
+      "file": "18-network-capture-redaction-budgets-and-stream-error-handling.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Advanced"
+    },
+    {
+      "slug": "19-webview-pool-session-affinity-caps-ttl-and-serialized-acquire",
+      "title": "Webview Pool: Session Affinity, Caps, TTL, and Serialized Acquire",
+      "file": "19-webview-pool-session-affinity-caps-ttl-and-serialized-acquire.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-session-recipes-recording-and-replaying-user-flows",
+      "title": "Session Recipes: Recording and Replaying User Flows",
+      "file": "20-session-recipes-recording-and-replaying-user-flows.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "21-vcr-cassettes-deterministic-offline-record-and-replay",
+      "title": "VCR Cassettes: Deterministic Offline Record and Replay",
+      "file": "21-vcr-cassettes-deterministic-offline-record-and-replay.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Advanced"
+    },
+    {
+      "slug": "22-portable-sessions-save-and-restore-via-a-store-port",
+      "title": "Portable Sessions: Save and Restore via a Store Port",
+      "file": "22-portable-sessions-save-and-restore-via-a-store-port.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "23-agent-tool-suite-mcp-tools-over-pool-and-service",
+      "title": "Agent Tool Suite: MCP Tools over Pool and Service",
+      "file": "23-agent-tool-suite-mcp-tools-over-pool-and-service.md",
+      "section": "Deep Dive",
+      "group": "Capture, Sessions, and Agent Intelligence",
+      "level": "Advanced"
+    },
+    {
+      "slug": "24-testing-strategy-with-fake-ports-and-offline-channel-fakes",
+      "title": "Testing Strategy with Fake Ports and Offline Channel Fakes",
+      "file": "24-testing-strategy-with-fake-ports-and-offline-channel-fakes.md",
+      "section": "Deep Dive",
+      "group": "Quality, Process, and Constraints",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "25-spec-driven-development-specs-plans-tasks-and-tdd-cycle-logs",
+      "title": "Spec-Driven Development: Specs, Plans, Tasks, and TDD Cycle Logs",
+      "file": "25-spec-driven-development-specs-plans-tasks-and-tdd-cycle-logs.md",
+      "section": "Deep Dive",
+      "group": "Quality, Process, and Constraints",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "26-feature-lineage-migration-scope-and-deliberately-deferred-surface",
+      "title": "Feature Lineage, Migration Scope, and Deliberately Deferred Surface",
+      "file": "26-feature-lineage-migration-scope-and-deliberately-deferred-surface.md",
+      "section": "Deep Dive",
+      "group": "Quality, Process, and Constraints",
+      "level": "Beginner"
+    },
+    {
+      "slug": "27-security-and-privacy-boundaries-plaintext-sessions-cassettes-redaction-limits",
+      "title": "Security and Privacy Boundaries: Plaintext Sessions, Cassettes, Redaction Limits",
+      "file": "27-security-and-privacy-boundaries-plaintext-sessions-cassettes-redaction-limits.md",
+      "section": "Deep Dive",
+      "group": "Quality, Process, and Constraints",
+      "level": "Advanced"
+    }
+  ]
+}
