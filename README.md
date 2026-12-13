@@ -11,6 +11,14 @@
 
 ---
 
+> **Deprecated / migration pointer.** Per Oracle Decision 4 (2026-12-12),
+> [`arrrrny/zuraffa_webview`](https://github.com/arrrrny/zuraffa_webview) is the
+> **sole v8 WebView successor** for ZikZak and the scraper transports.
+> `zuraffa_inappwebview` is excluded from the v8 migration fan-out and remains
+> published at 7.x for existing consumers; new WebView work should target
+> `zuraffa_webview`. See
+> [`specs/011-deprecation-migration-pointer/spec.md`](specs/011-deprecation-migration-pointer/spec.md).
+
 # zuraffa_inappwebview — monorepo
 
 **Zuraffa-native in-app webview for Flutter.** Clean typed API, headless
@@ -18,7 +26,7 @@ webview, cookie store, JS evaluation — built as a federated plugin whose
 platform adapters ride injected channels, so the whole core runs (and is
 tested) with zero native code present.
 
-This repo is the **successor to [`zikzak_inappwebview`](https://github.com/arrrrny/zikzak_inappwebview)**
+This repo was the **successor to [`zikzak_inappwebview`](https://github.com/arrrrny/zikzak_inappwebview)**
 with a **clean git history and a clean API**: nothing is inherited from the
 flutter_inappwebview-derived surface. The API is shaped by what the zuraffa
 ecosystem actually does with a webview — headless scraping, cookie/session
