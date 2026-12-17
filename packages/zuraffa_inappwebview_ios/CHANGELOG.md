@@ -1,3 +1,7 @@
+## 8.0.0-dev.45 - 2026-12-17
+
+Zuraffa 8.0.0-dev.45: zorphy ^3.9.5, zuraffa_core ^8.0.0-dev.45
+
 ## 7.6.1 - 2026-11-20
 
 - Fleet alignment to 7.6.1 and pub.dev 160/160 pana compliance.

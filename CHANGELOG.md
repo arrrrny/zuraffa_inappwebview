@@ -1,3 +1,7 @@
+## 8.0.0-dev.45 - 2026-12-17
+
+Zuraffa 8.0.0-dev.45: zorphy ^3.9.5, zuraffa_core ^8.0.0-dev.45
+
 ## Unreleased
 
 - **Deprecation/migration pointer (#14):** `zuraffa_inappwebview` is no longer the v8 WebView successor. Per Oracle Decision 4 (2026-12-12), [`arrrrny/zuraffa_webview`](https://github.com/arrrrny/zuraffa_webview) is the sole v8 successor for ZikZak and the scraper transports; this 7.x family remains published for existing consumers.
