@@ -2,7 +2,7 @@
 name: zuraffa_inappwebview_android
 description: >-
   Zuraffa-native in-app webview for Flutter - clean typed API, headless webview, cookies, sessions.
-version: 8.0.0-dev.49
+version: 8.0.0-dev.51
 homepage: https://zuraffa.com
 
 environment:
