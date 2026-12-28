@@ -1,3 +1,7 @@
+## 8.0.0-dev.70 - 2026-12-28
+
+Mono-version alignment to 8.0.0-dev.70 (zuraffa_core ^8.0.0-dev.70, zorphy 3.11.7, zuraffa_ci 1.5.12, mutation_gate 0.20.1, mutation_test 2.0.9).
+
 ## 8.0.0-dev.63 - 2026-12-23
 
 dev.63 release: zorphy 3.11.2, zuraffa_ci 1.5.7, mutation_test 2.0.5, mutation_gate 0.18.7
